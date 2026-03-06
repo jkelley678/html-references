@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Table Page</title>
+    <style>
+        tfoot{
+            text-align: center;
+        }
+        .opinions{
+            background-color: rgb(193, 203, 151);
+        }
+    </style>
+</head>
+<body>
+    <table  id="food-table">
+        <caption>My Favorite Foods</caption>
+        <colgroup>
+            <col >
+            <col span="2" class="opinions">
+        </colgroup>
+        <thead>
+            <tr>
+                <th scope="col">Food</th>
+                <th scope="col">Rating</th>
+                <th scope="col">Comments</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Cheez-Its</th>
+                <td>5/5</td>
+                <td>Absolute classic snack. Will rip through an entire box in one sitting</td>
+            </tr>
+            <tr>
+                <th scope="row">Rice</th>
+                <td>4/5</td>
+                <td>Great side dish for most meals</td>
+            </tr>
+            <tr>
+                <th scope="row">Chicken</th>
+                <td>5/5</td>
+                <td> Many dishes with chicken. Grew up eating it. I have learned to perfect it</td>
+            </tr>
+            <tr>
+                <th scope="row">Pizza</th>
+                <td>5/5</td>
+                <td>My favorite comfort food</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Total: 4.75/5</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <table >
+    <thead>
+        <tr>
+        <th colspan="3">Homework</th>
+        </tr>
+        <tr>
+        <th>Class</th>
+        <th>Assignment</th>
+        <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+        <td rowspan="2">History</td>
+        <td>Research Paper</td>
+        <td>In Progress</td>
+        </tr>
+        <tr>
+        <td>Presentation slides</td>
+        <td rowspan="2">Completed</td>
+        </tr>
+        <tr>
+        <td>Marketing</td>
+        <td>Social Media Blast</td>
+        </tr>
+    </tbody>
+    </table>
+</body>
+</html>
+<!--Validates-->

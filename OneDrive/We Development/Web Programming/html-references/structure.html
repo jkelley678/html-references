@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Barnaby's Full Semantic Blueprint</title>
+</head>
+<body>
+
+    <header>
+        <h1>Barnaby the Architect: The Official Documentation</h1>
+    </header>
+
+    <nav>
+        <h2>Site Navigation</h2>
+        <ul>
+            <li><a href="#main-article">The Story</a></li>
+            <li><a href="#technical">Technical Specs</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article id="main-article">
+            <header>
+                <h2>The Egg Discovery</h2>
+            </header>
+
+            <section>
+                <h3>The Process</h3>
+                <p>Barnaby approached the egg with architectural intent.</p>
+                
+                <ol start="1">
+                    <li>Analyze the site
+                        <ul>
+                            <li>Check structural integrity</li>
+                            <li>Measure the crumpet-scented radius</li>
+                        </ul>
+                    </li>
+                    <li value="2">Position the keystone</li>
+                </ol>
+            </section>
+
+            <aside>
+                <p><strong>Fact:</strong> Golden Retrievers are not officially licensed architects, but Barnaby is an exception.</p>
+            </aside>
+
+            <footer>
+                <p>End of Barnaby's Log.</p>
+            </footer>
+        </article>
+
+        <section id="technical">
+            <h3>Technical Metadata</h3>
+            <dl>
+                <dt>Keystone</dt>
+                <dd>The egg that defied physics.</dd>
+                <dt>Shell Fragment</dt>
+                <dd>Remnants of the brass-jade contraption.</dd>
+            </dl>
+
+            <details>
+                <summary>View Debugging Console</summary>
+                <menu>
+                    <li><button onclick="console.log('Log entry 1')">Refresh Fragments</button></li>
+                    <li><button onclick="alert('You did just press this button')">View Blueprint</button></li>
+                </menu>
+            </details>
+        </section>
+        <template id="part-template">
+            <div class="part">New Component</div>
+        </template>
+
+        <div id="host">
+            #shadow-root
+            <slot name="blueprint-details">Default Blueprint Content</slot>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright 2026 - The Barnaby Project</p>
+    </footer>
+
+</body>
+</html>
+<!--Validates-->

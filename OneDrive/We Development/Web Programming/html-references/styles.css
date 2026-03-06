@@ -1,0 +1,83 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(193, 203, 151);
+}
+
+#index-body {
+        margin: 0; 
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh; 
+}
+
+main {
+    flex: 1; 
+    padding: 20px;
+}
+
+footer {
+    background-color: rgba(0,0,0,0.1); 
+    padding: 10px 10px;
+    text-align: center;
+}
+
+header {
+    padding: 0 10px;
+}
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+table, th, td{
+    border: 1px solid black;
+
+}
+a{
+    color:blue;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+    color:darkblue
+}
+th{
+    background-color: rgba(0,0,0,0.1);
+    color:rgb(26, 76, 1);
+
+}
+td{
+    background-color: rgba(0,0,0,0.05);
+}
+table{
+    border:none;
+    padding: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    margin: 20px auto;
+    padding:5px;
+}
+input{
+    background-color: rgb(105, 140, 103);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+table video{
+    max-width:100px;
+    max-height:100px;
+}
+
+video-column {
+    /* 1. This turns your custom tag into a container that allows items to sit side-by-side */
+    display: flex;
+    flex-wrap: wrap; /* This allows them to move to a new row when space runs out */
+    gap: 0;
+}
+
+video-column video {
+
+    width: 10px;
+    height: auto;
+}
+
