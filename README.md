@@ -1,0 +1,3 @@
+# Project 1
+## Quick overview
+This project definitely took a while. Manually inputting every tag and having to create instances to use dsaid tags got a bit repetetive and boring ,but I did it! I didn't focus too much on the CSS side of things, and barely touched on the JS. When it came to my experiments, I focused mainly on entity cramming. I wanted to see how HTML would work with nested tables, and it seemed to do fine. I then, in a new file, inputted 10,000 videos which definitely messes up/slows the browser down. A couple times it would just go completely white. The third one was to see how nested div tags would act.
